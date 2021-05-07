@@ -32,7 +32,7 @@ To have a coverage feedback you can also do to output directly in the terminal.
 coverage run -m pytest -v && coverage report -m
 ```
 
-# #Decorators
+## Decorators
 While still a mess there are a bunch of decorators available in the `tests.utils.decorators`
 class, that I'll probably move later in a proper separate module.
 
