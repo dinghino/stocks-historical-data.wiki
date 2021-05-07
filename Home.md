@@ -9,7 +9,7 @@ up with master that's the case and I'm probably undergoing some refactoring.
 > This project is still under initial development and prone to major changes
 > until it reaches it's version 1.0.0.
 
-If you plan on trying to use it as dependecy take a look on [using as library](/using-as-library)
+If you plan on trying to use it as dependecy take a look on [using as library](./using-as-library)
 
 If you want to contribute follow the getting started below, then explore the rest
 of the wiki
